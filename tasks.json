@@ -1,0 +1,20 @@
+[
+    {
+        "text": "Explore Keyboard Shortcuts (Enter, Del, Ctrl+D)",
+        "completed": false,
+        "priority": "High",
+        "due_date": "2026-07-17"
+    },
+    {
+        "text": "Try Dark Mode toggle in the bottom right",
+        "completed": false,
+        "priority": "Medium",
+        "due_date": "2026-07-18"
+    },
+    {
+        "text": "Double click this task to edit details",
+        "completed": false,
+        "priority": "Low",
+        "due_date": "2026-07-20"
+    }
+]
